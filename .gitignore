@@ -1,0 +1,16 @@
+/.venv/
+/artifacts/
+/data/
+*.csv
+*.jsonl
+*.log
+*.pkl
+*.joblib
+*.pt
+*.npz
+*.npy
+__pycache__/
+.ipynb_checkpoints/
+.env
+.idea/
+.vscode/
